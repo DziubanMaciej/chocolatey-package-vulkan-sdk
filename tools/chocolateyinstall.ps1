@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop';
 
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$sdk_version = "1.4.363.1" # Not using ChocolateyPackageVersion, since it's normalized.
+$sdk_version = "1.4.370.0" # Not using ChocolateyPackageVersion, since it's normalized.
 
 # Get install directory. Either specified in package params or default.
 $pp = Get-PackageParameters
@@ -19,7 +19,7 @@ $packageArgs = @{
   fileType      = 'exe'
   url           = "https://sdk.lunarg.com/sdk/download/$sdk_version/windows/vulkansdk-windows-X64-$sdk_version.exe"
   softwareName  = 'VulkanSDK*'
-  checksum      = 'C02932BD9A968B22D404536108ADAACAC908C081CD6B0113F5BFEFC523DD0A6A'
+  checksum      = '05B984F7279C82B5E4CEE9DB326ADE1F759230FA07A37F5F1F486F158F3A4102'
   checksumType  = 'sha256'
   silentArgs    = "install --accept-licenses --confirm-command --accept-messages --root=$installDir"
   validExitCodes= @(0)
